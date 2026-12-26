@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Fixed-Asset-Management?style=flat-square&logo=github" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Management/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Fixed-Asset-Management?style=flat-square&logo=github" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Management/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Fixed-Asset-Management?style=flat-square" alt="Last Commit"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Fixed-Asset-Management/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -60,51 +60,51 @@ The global **Fixed Asset Management Software** market is valued at approximately
 
 ## 💻 Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting equipment registries, preventive/corrective maintenance work orders, automated Straight-Line/Degressive depreciation boards, and double-entry General Ledger postings.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source BI and analytics platform widely paired with fixed-asset databases and ERPs to build executive CapEx, depreciation forecast, and maintenance KPI dashboards.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   Community-maintained document management system ideal for archiving fixed-asset purchase invoices, warranty certificates, lease agreements, and audit trails with OCR.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Flagship 100% open-source enterprise ERP featuring full Fixed Asset Management—supporting asset capitalization, custody movement logs, preventive maintenance schedules, multi-book Straight-Line/WDV/Double-Declining depreciation, Capital Work-in-Progress (CWIP), and disposal GL entries.
 
-- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Leading open-source Infrastructure Resource Modeling (IRM) and IPAM/DCIM platform for tracking data center racks, network hardware, serial numbers, and physical/virtual infrastructure assets.
 
-- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT (`grokability/snipe-it`)](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   Industry-standard open-source IT and physical asset management platform featuring QR/barcode label printing, employee check-in/check-out custody, straight-line depreciation schedules, maintenance logs, and audit trails.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern open-source relational spreadsheet-database hybrid combining Excel-compatible depreciation functions (`SLN`, `DDB`, `DB`, `SYD`, `VDB`) with Python formulas, cell-level audit logs, and dynamic Fixed Asset Register (FAR) schedules.
 
-- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
+- **[InvenTree (`inventree/InvenTree`)](https://github.com/inventree/InvenTree)** [![GitHub_Stars](https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white)](https://github.com/inventree/InvenTree/stargazers)  
   Modern open-source inventory and equipment management system built on Python/Django supporting serial-numbered asset tracking, multi-level BOMs, supplier purchase history, and custom barcode labels.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Comprehensive open-source IT Asset Management (ITAM), CMDB, and service desk platform offering financial asset blocks (purchase value, amortization rate, net book value, warranty expiration) and automated discovery agents.
 
-- **[Shelf (`Shelf-nu/shelf.nu`)](https://github.com/Shelf-nu/shelf.nu)** [![GitHub stars](https://img.shields.io/github/stars/Shelf-nu/shelf.nu?style=social&color=white)](https://github.com/Shelf-nu/shelf.nu/stargazers)  
+- **[Shelf (`Shelf-nu/shelf.nu`)](https://github.com/Shelf-nu/shelf.nu)** [![GitHub_Stars](https://img.shields.io/github/stars/Shelf-nu/shelf.nu?style=social&color=white)](https://github.com/Shelf-nu/shelf.nu/stargazers)  
   Modern open-source physical asset management platform built with TypeScript, Remix, and Supabase featuring instant QR code generation, mobile camera scanning, custody assignments, and location audits.
 
-- **[Homebox (`hay-kot/homebox`)](https://github.com/hay-kot/homebox)** [![GitHub stars](https://img.shields.io/github/stars/hay-kot/homebox?style=social&color=white)](https://github.com/hay-kot/homebox/stargazers)  
+- **[Homebox (`hay-kot/homebox`)](https://github.com/hay-kot/homebox)** [![GitHub_Stars](https://img.shields.io/github/stars/hay-kot/homebox?style=social&color=white)](https://github.com/hay-kot/homebox/stargazers)  
   Lightweight, fast self-hosted inventory and asset organizer written in Go for tracking equipment, warranties, purchase prices, and QR labels.
 
-- **[Ralph (`allegro/ralph`)](https://github.com/allegro/ralph)** [![GitHub stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
+- **[Ralph (`allegro/ralph`)](https://github.com/allegro/ralph)** [![GitHub_Stars](https://img.shields.io/github/stars/allegro/ralph?style=social&color=white)](https://github.com/allegro/ralph/stargazers)  
   Enterprise open-source Data Center Infrastructure Management (DCIM) and asset lifecycle system developed by Allegro tracking hardware purchase prices, depreciation periods, barcode labels, and rack locations.
 
-- **[Part-DB (`Part-DB/Part-DB-symfony`)](https://github.com/Part-DB/Part-DB-symfony)** [![GitHub stars](https://img.shields.io/github/stars/Part-DB/Part-DB-symfony?style=social&color=white)](https://github.com/Part-DB/Part-DB-symfony/stargazers)  
+- **[Part-DB (`Part-DB/Part-DB-symfony`)](https://github.com/Part-DB/Part-DB-symfony)** [![GitHub_Stars](https://img.shields.io/github/stars/Part-DB/Part-DB-symfony?style=social&color=white)](https://github.com/Part-DB/Part-DB-symfony/stargazers)  
   Open-source inventory and spare-parts management system for electronic components, lab equipment, and maintenance stockrooms with barcode support.
 
-- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
+- **[OpenBoxes (`openboxes/openboxes`)](https://github.com/openboxes/openboxes)** [![GitHub_Stars](https://img.shields.io/github/stars/openboxes/openboxes?style=social&color=white)](https://github.com/openboxes/openboxes/stargazers)  
   Open-source supply chain, warehouse, and equipment inventory management system designed for healthcare and enterprise logistics.
 
-- **[Atlas CMMS (`Grashjs/cmms`)](https://github.com/Grashjs/cmms)** [![GitHub stars](https://img.shields.io/github/stars/Grashjs/cmms?style=social&color=white)](https://github.com/Grashjs/cmms/stargazers)  
+- **[Atlas CMMS (`Grashjs/cmms`)](https://github.com/Grashjs/cmms)** [![GitHub_Stars](https://img.shields.io/github/stars/Grashjs/cmms?style=social&color=white)](https://github.com/Grashjs/cmms/stargazers)  
   Modern open-source Computerized Maintenance Management System (CMMS) for preventive maintenance, work orders, asset tracking, and spare parts management.
 
 ---
