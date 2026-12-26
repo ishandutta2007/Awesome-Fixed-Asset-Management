@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Asset Management (Fixed Assets)](https://xero.com)**  
-
-  Cloud accounting fixed asset register enabling businesses and advisors to pool assets, track purchase details, run bulk monthly Straight-Line or Diminishing Value depreciation, and record disposals.
-
-
-
-- **[Asset Panda](https://assetpanda.com)**  
-
-  Cloud-based physical asset tracking and fixed asset lifecycle platform combining mobile barcode/QR scanning, custom audit workflows, depreciation schedules, and maintenance logs.
-
-
-
-- **[EZO (formerly EZOfficeInventory)](https://ezo.io)**  
-
-  Cloud equipment and fixed asset management software uniting physical check-in/check-out, Straight-Line and Declining-Balance depreciation, vendor warranties, and accounting exports.
-
-
-
-- **[UpKeep](https://upkeep.com)**  
-
-  Mobile-first Computerized Maintenance Management System (CMMS) and Enterprise Asset Management (EAM) SaaS streamlining preventive maintenance work orders, asset downtime tracking, and spare parts.
-
-
-
-- **[MaintainX](https://getmaintainx.com)**  
-
-  Modern cloud CMMS and digital work-order platform empowering industrial, facility, and frontline teams to manage asset inspections, SOP checklists, preventive maintenance, and parts inventory.
-
-
-
-- **[Sage Fixed Assets](https://sage.com)**  
-
-  Industry-benchmark fixed asset depreciation, tracking, and planning suite supporting 50+ depreciation methods (GAAP, IFRS, MACRS, ADS), physical barcode inventories, and Capital-in-Progress (CIP) management.
-
-
-
-- **[Sortly](https://sortly.com)**  
-
-  Visual inventory and physical asset tracking software featuring mobile QR/barcode scanning, multi-location folders, low-stock alerts, and check-in/check-out workflows.
-
-
-
-- **[Fishbowl](https://fishbowlinventory.com)**  
-
-  Manufacturing and warehouse inventory/asset management platform integrating tightly with QuickBooks and Xero for barcode asset tracking, serial/lot control, and work-order management.
-
-
-
-- **[NetFacilities](https://netfacilities.com)**  
-
-  Web-based Computerized Maintenance Management System (CMMS) and fixed asset tracking suite offering preventive maintenance scheduling, vendor dispatch, and multi-site asset reporting.
-
-
-
-- **[Bloomberg Tax Fixed Assets](https://bloombergtax.com)**  
-
-  Enterprise tax depreciation software automating complex US federal/state MACRS, bonus depreciation, Section 179 elections, and tax-to-book reconciliation schedules.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Bloomberg Tax Fixed Assets](https://bloombergtax.com)** | Enterprise tax depreciation software automating US federal/state MACRS, bonus depreciation, Section 179 elections, and tax-to-book reconciliation. | Custom quote (priced by asset count; no public fixed rate) | No free tier or self-serve trial; guided demo only upon request | ~$15B annual revenue (Bloomberg L.P.; est. $40B–$60B+ private valuation) |
+| **[Sage Fixed Assets](https://sage.com)** | Fixed asset depreciation, tracking, and planning suite supporting 50+ methods (GAAP, IFRS, MACRS, ADS), barcode inventories, and CIP management. | ~$300/mo (cloud) or ~$5,500 license + ~$1,600/yr maintenance (on-prem) | No free tier; trial/demo available upon request via sales | ~$3.7B annual revenue (The Sage Group plc; ~$13B–$15B EV) |
+| **[NetFacilities](https://netfacilities.com)** | Web-based CMMS and fixed asset tracking suite offering preventive maintenance scheduling, vendor dispatch, and multi-site asset reporting. | ~$45/feature/mo (custom enterprise quotes for multi-site) | No free tier; demo-guided trial available upon request | ~$1B annual revenue (MRI Software; ~$10B valuation) |
+| **[Xero Asset Management (Fixed Assets)](https://xero.com)** | Cloud accounting fixed asset register enabling businesses to pool assets, run bulk monthly Straight-Line/Diminishing Value depreciation, and record disposals. | ~$27–$29/mo (Early/Starter plan; 20 invoices/mo, 5–10 bills/mo) | No free tier; 30-day free trial (full platform access, no credit card) | ~$1.5B–$1.9B annual revenue (~$8.9B–$9.5B market cap) |
+| **[MaintainX](https://getmaintainx.com)** | Cloud CMMS and digital work-order platform for asset inspections, SOP checklists, preventive maintenance, and parts inventory. | $20–$25/user/mo (Essential); Basic plan is $0 | Free-forever Basic plan: unlimited assets/WOs & requesters, 2 repeating WOs/mo, 2 procedure WOs/mo, 5 image WOs/mo, 1-mo analytics | ~$135M+ ARR ($3.6B acquisition valuation by Autodesk) |
+| **[UpKeep](https://upkeep.com)** | Mobile-first CMMS and EAM SaaS streamlining preventive maintenance work orders, asset downtime tracking, and spare parts. | $24/user/mo (Essential; PM requires Premium at $55/user/mo) | No free tier (unlimited free requesters/view-only); 7-day free trial (no credit card) | ~$22M–$27M ARR (est. $160M–$260M valuation) |
+| **[Sortly](https://sortly.com)** | Visual inventory and physical asset tracking software featuring mobile QR/barcode scanning, multi-location folders, and check-in/check-out. | $49/mo (Advanced, billed monthly) | Free-forever plan: 1 user, up to 100 unique items, 1 custom field, basic QR/barcode scanning | ~$10M–$50M ARR (est. $130M–$190M valuation) |
+| **[Fishbowl](https://fishbowlinventory.com)** | Manufacturing and warehouse inventory/asset management platform integrating with QuickBooks and Xero for barcode tracking and work orders. | $229/mo (Cloud Essentials, 2 users); $595/mo (Advanced) + paid onboarding | No free tier or self-serve trial; guided sales demo / sandbox sample data | ~$16M–$35M est. annual revenue (est. $80M–$250M+ valuation) |
+| **[Asset Panda](https://assetpanda.com)** | Cloud-based physical asset tracking and fixed asset lifecycle platform combining mobile barcode/QR scanning, audits, depreciation, and maintenance logs. | ~$3,000/yr (Starter; 5 users, 1,000 assets) | No free tier; 7-day free trial (up to 14 days via promo, no credit card) | ~$10M–$14M est. ARR (private, bootstrapped) |
+| **[EZO (formerly EZOfficeInventory)](https://ezo.io)** | Cloud equipment and fixed asset management software uniting check-in/check-out, Straight-Line/Declining-Balance depreciation, and accounting exports. | ~$44–$63/mo (Essential, 100–300 items, billed annually) | No free tier; 14–15 day free trial (no credit card) | Private, lightly funded (~$200K seed; undisclosed ARR) |
 
 
 
